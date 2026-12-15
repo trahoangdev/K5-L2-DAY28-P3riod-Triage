@@ -1,0 +1,5 @@
+op,seq,track,a1,a2,a3,a4
+split,sequence_05,1423,33,,,
+split,sequence_05,1427,33,,,
+merge,sequence_05,1423,30002,,,
+merge,sequence_05,1427,30001,,,
